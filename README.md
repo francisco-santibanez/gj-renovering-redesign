@@ -46,3 +46,9 @@ src/
 ```
 
 Tjänsternas innehåll finns i `src/data/services.js`. Företagsuppgifter redigeras i `src/data/company.js`. Bildkrediter och information om att bilderna är exempel finns intill respektive bild.
+
+## Publicering
+
+Webbplatsen publiceras automatiskt till GitHub Pages när ändringar pushas till `main`. Arbetsflödet finns i `.github/workflows/deploy.yml` och kan även startas manuellt från fliken **Actions**.
+
+Den publicerade webbplatsen finns på <https://francisco-santibanez.github.io/gj-renovering-redesign/>.
