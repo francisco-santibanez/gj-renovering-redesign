@@ -22,7 +22,7 @@ export default function Navbar() {
           aria-label={`${company.name} – startsida`}
         >
           <img
-            src="/logo.png"
+            src={`${import.meta.env.BASE_URL}logo.png`}
             alt="G&J Renovering"
             className="brand-logo"
             width="300"

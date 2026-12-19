@@ -11,7 +11,7 @@ export default function Footer() {
           <div className="col-lg-4">
             <div className="footer-brand-wrap mb-3">
               <img
-                src="/logo.png"
+                src={`${import.meta.env.BASE_URL}logo.png`}
                 alt="G&J Renovering"
                 className="footer-logo"
                 width="300"
