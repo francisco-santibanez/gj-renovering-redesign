@@ -29,7 +29,7 @@ Vite visar adressen till utvecklingsservern i terminalen.
 | Kommando | Beskrivning |
 | --- | --- |
 | `npm run dev` | Startar utvecklingsservern |
-| `npm run build` | Bygger produktionsversionen till `dist/` |
+| `npm run build` | Bygger produktionsversionen till `docs/` |
 | `npm run preview` | Förhandsvisar produktionsbygget lokalt |
 | `npm run lint` | Kör Oxlint |
 
@@ -49,6 +49,6 @@ Tjänsternas innehåll finns i `src/data/services.js`. Företagsuppgifter redige
 
 ## Publicering
 
-Webbplatsen publiceras automatiskt till GitHub Pages när ändringar pushas till `main`. Arbetsflödet finns i `.github/workflows/deploy.yml` och kan även startas manuellt från fliken **Actions**.
+GitHub Pages publicerar produktionsbygget från `main /docs`. Kör `npm run build` efter ändringar och pusha både källkoden och den uppdaterade `docs/`-mappen.
 
 Den publicerade webbplatsen finns på <https://francisco-santibanez.github.io/gj-renovering-redesign/>.

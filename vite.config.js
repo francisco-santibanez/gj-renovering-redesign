@@ -4,5 +4,8 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   base: '/gj-renovering-redesign/',
+  build: {
+    outDir: 'docs',
+  },
   plugins: [react()],
 })
